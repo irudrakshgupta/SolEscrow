@@ -1,0 +1,31 @@
+{
+  "name": "solescrow-client",
+  "version": "1.0.0",
+  "description": "Node.js client for SolEscrow decentralized escrow protocol",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "anchor build",
+    "test": "anchor test",
+    "deploy": "anchor deploy",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.29.0",
+    "@solana/web3.js": "^1.87.6",
+    "@solana/spl-token": "^0.3.9",
+    "bs58": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "solana",
+    "escrow",
+    "defi",
+    "anchor",
+    "blockchain"
+  ],
+  "author": "SolEscrow Team",
+  "license": "MIT"
+}
